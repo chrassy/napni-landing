@@ -134,11 +134,14 @@
       next.focus(); next.click();
     });
   });
-  customInput.addEventListener("input", () => { selectSwatch(null); setColor(customInput.value); });
+  // The white-label tuner is only on the home page.
+  if (customInput) customInput.addEventListener("input", () => { selectSwatch(null); setColor(customInput.value); });
 
   const nameInput = document.getElementById("club-name");
-  nameInput.addEventListener("input", () => setName(nameInput.value));
-  setName(nameInput.value);
+  if (nameInput) {
+    nameInput.addEventListener("input", () => setName(nameInput.value));
+    setName(nameInput.value);
+  }
   setColor("#2563eb");
 
   /* ---------- illustrative UPN QR ---------- */
