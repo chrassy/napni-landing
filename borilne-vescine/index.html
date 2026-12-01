@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="sl" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GymRhythm za borilne klube — skupine, prisotnost, pasovi in članarine</title>
+  <meta name="description" content="GymRhythm za karate, judo, BJJ in druge borilne klube: skupine na tedenskem urniku, prisotnost v nekaj dotikih, pasovi in napredovanja, mesečne članarine staršem z UPN QR in računi s FURS.">
+  <meta name="theme-color" content="#0a0b0d">
+  <link rel="canonical" href="https://gymrhythmapp.com/borilne-vescine/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gymrhythmapp.com/borilne-vescine/">
+  <meta property="og:site_name" content="GymRhythm">
+  <meta property="og:locale" content="sl_SI">
+  <meta property="og:title" content="GymRhythm za borilne klube">
+  <meta property="og:description" content="Skupine na urniku, prisotnost v nekaj dotikih, pasovi in članarine staršem. Za karate, judo, BJJ in druge borilne klube.">
+  <meta property="og:image" content="https://gymrhythmapp.com/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#vsebina">Preskoči na vsebino</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="wrap nav__inner">
+      <a class="logo" href="/" aria-label="GymRhythm — domov">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--volt)"/><path d="M6 16.5h4.5l2.5-6 4.5 12 3-8.5 1.5 2.5H26" fill="none" stroke="#0a0b0d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="logo__word">gymrhythm</span>
+      </a>
+      <nav class="nav__links" aria-label="Glavna navigacija">
+        <a href="#skupine">Skupine</a>
+        <a href="#prisotnost">Prisotnost</a>
+        <a href="#pasovi">Pasovi</a>
+        <a href="#clanarine">Članarine</a>
+        <a href="#zacetek">Začetek</a>
+        <a href="/">Za fitnese</a>
+      </nav>
+      <a class="nav__login" href="https://app.gymrhythmapp.com/login" data-app-login>Prijava</a>
+      <a class="btn btn--volt btn--sm nav__cta" href="/?klub=borilni#registracija">Ustvarite klub</a>
+      <button class="nav__burger" aria-label="Odpri meni" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#skupine">Skupine in urnik</a>
+      <a href="#prisotnost">Prisotnost</a>
+      <a href="#pasovi">Pasovi in napredovanja</a>
+      <a href="#clanarine">Članarine in starši</a>
+      <a href="#zacetek">Kako začnete</a>
+      <a href="/">GymRhythm za fitnese</a>
+      <a href="https://app.gymrhythmapp.com/login" data-app-login>Prijava v klub</a>
+      <a class="btn btn--volt" href="/?klub=borilni#registracija">Ustvarite klub</a>
+    </div>
+  </header>
+
+  <main id="vsebina">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="wrap hero__inner">
+        <p class="eyebrow reveal"><span class="pulse"></span> Za karate, judo, BJJ in druge borilne klube</p>
+        <h1 class="hero__title reveal">
+          Vi učite na blazini.<br>
+          <span class="hl">GymRhythm</span> <span class="hero__keep">vodi klub.</span>
+        </h1>
+        <p class="hero__lead reveal">
+          Skupine na tedenskem urniku, prisotnost, ki jo trener odkljuka na telefonu, pasovi in napredovanja, mesečne članarine staršem z UPN QR kodo in računi, potrjeni pri FURS. Brez Excela, brez listkov in brez lovljenja plačil.
+        </p>
+        <div class="hero__ctas reveal">
+          <a class="btn btn--volt btn--lg" href="/?klub=borilni#registracija">Ustvarite borilni klub <span aria-hidden="true">→</span></a>
+          <a class="btn btn--ghost btn--lg" href="#kontakt">Rezervirajte predstavitev</a>
+        </div>
+        <ul class="hero__ticks reveal" aria-label="Ključne prednosti">
+          <li>Nihče se ne prijavlja na trening</li>
+          <li>Članarino plača starš, ne otrok</li>
+          <li>Davčno potrjevanje FURS vključeno</li>
+        </ul>
+
+        <!-- product mock: the coach's attendance sheet -->
+        <div class="ma-stage reveal">
+          <div class="ma-sheet" role="img" aria-label="Prikaz prisotnosti za skupino v aplikaciji GymRhythm">
+            <div class="ma-sheet__h">
+              <small>Ponedeljek, 18:00 · Dvorana 1</small>
+              <b>Otroci 7–10 let</b>
+              <span class="ma-sheet__all"><em>Vsi</em><em>Nihče</em></span>
+            </div>
+            <ul>
+              <li class="on"><i></i><span>Ana Kovač</span><span class="belt" style="--b1:#fde047;--b2:#ffffff"></span></li>
+              <li class="on"><i></i><span>Bor Novak</span><span class="belt" style="--b1:#fb923c"></span></li>
+              <li><i></i><span>Ela Horvat</span><span class="belt" style="--b1:#fde047"></span></li>
+              <li class="on"><i></i><span>Jakob Zupan</span><span class="belt" style="--b1:#ffffff"></span></li>
+              <li class="on"><i></i><span>Lara Potočnik</span><span class="belt" style="--b1:#fb923c;--b2:#fde047"></span></li>
+              <li class="on"><i></i><span>Maks Krajnc</span><span class="belt" style="--b1:#16a34a"></span></li>
+            </ul>
+            <div class="ma-sheet__save">Shrani · 5 prisotnih</div>
+          </div>
+          <div class="toast toast--a"><span class="toast__ic ok">✓</span><div><b>Prisotnost shranjena</b><small>5 obiskov, Ela manjka</small></div></div>
+          <div class="toast toast--b"><span class="toast__ic club">€</span><div><b>Članarina za december</b><small>Predračun z UPN QR poslan staršem</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROBLEM ============ -->
+    <section class="section" id="skupine">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="kicker">Drugače kot fitnes</p>
+          <h2>Borilni klub ne prodaja terminov. Ima skupine.</h2>
+          <p class="section__lead">V fitnesu se stranka prijavi na vadbo. V borilnem klubu je otrok v skupini, ki trenira ob ponedeljkih in sredah ob šestih, in pride. GymRhythm za borilne klube dela tako, kot delate vi.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card card--wide card--hot reveal">
+            <div class="card__ic"><i class="ic ic-users"></i></div>
+            <h3>Skupine z urnikom</h3>
+            <p>Lastnik ali vodja enkrat naredi skupine, jim določi dneve in ure ter vanje doda člane. Vsaka skupina ima svojega trenerja. Na trening se nihče ne prijavlja in nihče ne odpoveduje — skupina je na urniku, dokler je ne umaknete.</p>
+            <ul class="tags"><li>Otroci, začetniki, napredni, tekmovalci</li><li>Več terminov na teden</li><li>Člana dodate z iskanjem</li></ul>
+          </article>
+          <article class="card reveal">
+            <div class="card__ic"><i class="ic ic-cal"></i></div>
+            <h3>Vodene vadbe, ko jih rabite</h3>
+            <p>Seminar, open mat ali poletni tabor z omejenim številom mest? Za te ostanejo vadbe s prijavo, čakalno vrsto in prisotnostjo — poleg skupin.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ATTENDANCE ============ -->
+    <section class="section split" id="prisotnost">
+      <div class="wrap split__inner">
+        <div class="split__copy reveal">
+          <p class="kicker">Prisotnost</p>
+          <h2>Trener odpre skupino, odkljuka, kdo manjka, in shrani.</h2>
+          <p class="section__lead">Na telefonu, na začetku treninga. Vsi člani skupine so že obkljukani, trener odkljuka le tiste, ki jih ni. Vsak prisoten dobi obisk, ki šteje na karto kot vsak drug.</p>
+          <ul class="ma-list">
+            <li><b>Najprej svoje skupine.</b> Trener v Prisotnosti vidi današnje skupine, svoje na vrhu, in koliko jih je že označenih.</li>
+            <li><b>Gost na treningu.</b> Otroka, ki je prišel na poskusni trening ali iz druge skupine, doda z iskanjem.</li>
+            <li><b>Popravek brez zmede.</b> Če trener koga odkljuka pozneje, se njegov obisk razveljavi, z razlogom.</li>
+            <li><b>Dva trenerja hkrati?</b> Obisk se zapiše enkrat, tudi če oba shranita isti trening.</li>
+          </ul>
+        </div>
+        <div class="ma-panel reveal" aria-label="Današnje skupine v Prisotnosti">
+          <div class="ma-panel__h"><b>Prisotnost</b><small>Ponedeljek, 1. december</small></div>
+          <ul class="ma-groups">
+            <li><time>17:00</time><span><b>Malčki 4–6 let</b><small>Maja (moja)</small></span><em class="ok">8 prisotnih · 1 manjka</em></li>
+            <li><time>18:00</time><span><b>Otroci 7–10 let</b><small>Maja (moja)</small></span><em class="go">Odpri · 6 članov</em></li>
+            <li><time>19:00</time><span><b>Mladinci</b><small>Tim</small></span><em>Odpri · 12 članov</em></li>
+            <li><time>20:15</time><span><b>Odrasli</b><small>Tim</small></span><em>Še ni</em></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BELTS ============ -->
+    <section class="section split split--rev" id="pasovi">
+      <div class="wrap split__inner">
+        <div class="split__copy reveal">
+          <p class="kicker">Pasovi in napredovanja <span class="soon">beta</span></p>
+          <h2>Kdo ima kateri pas — in kdo je pripravljen na naslednjega.</h2>
+          <p class="section__lead">Lestvico pasov dobite s predlogo in jo prilagodite. Napredovanje vpišete za vse, ki so izpit opravili, naenkrat — z datumom in izpraševalcem. Pasove vklopimo na vašo željo.</p>
+          <ul class="ma-list">
+            <li><b>Predloge:</b> karate (kyu), judo po Judo zvezi Slovenije, brazilski jiu-jitsu za odrasle in za otroke. Tudi dvobarvni pasovi, kot sta belo-rumeni ali sivo-beli.</li>
+            <li><b>Črtice na pasu</b> za BJJ, od ene do štiri, kot jih trener podeli na treningu.</li>
+            <li><b>Obiski od zadnjega pasu</b> pri vsakem članu: razvrstite po njih in vidite, kdo je na vrsti za izpit.</li>
+            <li><b>Zgodovina pasov</b> na profilu člana, trenutni pas pa ob njegovem imenu.</li>
+          </ul>
+        </div>
+        <div class="ma-panel reveal" aria-label="Lestvica pasov za judo">
+          <div class="ma-panel__h"><b>Pasovi kluba</b><small>Predloga: judo</small></div>
+          <ul class="ma-belts">
+            <li><span class="belt" style="--b1:#ffffff"></span>Beli pas</li>
+            <li><span class="belt" style="--b1:#fde047;--b2:#ffffff"></span>8. kyu – belo-rumeni</li>
+            <li><span class="belt" style="--b1:#fde047"></span>7. kyu – rumeni</li>
+            <li><span class="belt" style="--b1:#fb923c;--b2:#fde047"></span>6. kyu – rumeno-oranžni</li>
+            <li><span class="belt" style="--b1:#fb923c"></span>5. kyu – oranžni</li>
+            <li><span class="belt" style="--b1:#16a34a;--b2:#fb923c"></span>4. kyu – oranžno-zeleni</li>
+            <li><span class="belt" style="--b1:#16a34a"></span>3. kyu – zeleni</li>
+            <li><span class="belt" style="--b1:#2563eb"></span>2. kyu – modri</li>
+            <li><span class="belt" style="--b1:#92400e"></span>1. kyu – rjavi</li>
+            <li><span class="belt" style="--b1:#171717"></span>1. dan – črni</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MONEY ============ -->
+    <section class="section" id="clanarine">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="kicker">Članarine in starši</p>
+          <h2>Članarina gre staršem. Opomin gre sam.</h2>
+          <p class="section__lead">Ko se karta izteka, gre predračun za podaljšanje z UPN QR kodo tistemu, ki plača — staršu, ne otroku. Ko je plačano, GymRhythm izda račun, ga potrdi pri FURS in staršu pošlje potrdilo.</p>
+        </div>
+        <div class="grid">
+          <article class="card reveal">
+            <div class="card__ic"><i class="ic ic-doc"></i></div>
+            <h3>Mesečni predračuni</h3>
+            <p>Pred iztekom karte predračun z UPN QR kodo, po plačilu račun s FURS. Starš z več otroki dobi predračun za vsakega.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__ic"><i class="ic ic-msg"></i></div>
+            <h3>Opomini brez nerodnih klicev</h3>
+            <p>Kdor ne plača, dobi vljuden opomin po e-pošti, vsak teden, dokler ni plačano. Vi le pogledate, kdo je še na seznamu.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__ic"><i class="ic ic-pen"></i></div>
+            <h3>Pristopna izjava s podpisom</h3>
+            <p>Starš podpiše pristopno izjavo s prstom na tablici ali prek povezave. Z QR kodo na recepciji jo nov član izpolni in podpiše kar na svojem telefonu.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__ic"><i class="ic ic-tag"></i></div>
+            <h3>Cenik za društvo</h3>
+            <p>Klub začne z mesečno vadnino za odrasle in otroke, letno članarino in izpitom za pas. Brez DDV, kot ga ima večina društev — cene nastavite sami.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__ic"><i class="ic ic-msg"></i></div>
+            <h3>Obvestila staršem</h3>
+            <p>Odpovedan trening, tekmovanje ali izpit za pas: eno sporočilo članom in staršem po e-pošti ali SMS-u, takoj ali ob izbranem času.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__ic"><i class="ic ic-grid"></i></div>
+            <h3>Aplikacija za člane</h3>
+            <p>Karta, prijave na vadbe in dokumenti na telefonu — v brskalniku ali v aplikaciji za iPhone in Android, pod imenom vašega kluba.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ START ============ -->
+    <section class="section onboard" id="zacetek">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <p class="kicker">Kako začnete</p>
+          <h2>V enem večeru od Excela do prvega treninga.</h2>
+          <p class="section__lead">Do zagona klub dela v testnem načinu: računi gredo v testno okolje FURS, sporočila dobi samo ekipa. Priprava kluba sproti pokaže, kaj še manjka.</p>
+        </div>
+        <ol class="steps">
+          <li class="reveal"><span>1</span><div><h3>Ustvarite borilni klub</h3><p>Ob registraciji izberete <b>Borilni klub</b>. Klub dobi vse, kar borilni klub potrebuje, in nič fitnesa, ki ga ne rabite.</p></div></li>
+          <li class="reveal"><span>2</span><div><h3>Uvozite člane iz Excela</h3><p>GymRhythm sam prepozna stolpce, pokaže podvojene in napačne vrstice, in uvoz lahko tudi prekličete.</p></div></li>
+          <li class="reveal"><span>3</span><div><h3>Naredite skupine in urnik</h3><p>Imena, dnevi, ure, trener in člani. Pasove dodate s predlogo za svoj šport.</p></div></li>
+          <li class="reveal"><span>4</span><div><h3>Trenerji kljukajo</h3><p>Od prvega treninga naprej. Obiski, pasovi in članarine so od tu naprej na enem mestu.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta" id="kontakt">
+      <div class="wrap"><div class="cta__inner reveal">
+        <h2>Pokažemo vam na vašem klubu.</h2>
+        <p>V 30 minutah: vaše skupine, prisotnost na telefonu in članarina od predračuna do potrjenega računa.</p>
+        <div class="cta__actions">
+          <a class="btn btn--dark btn--lg" href="/?klub=borilni#registracija">Ustvarite borilni klub <span aria-hidden="true">→</span></a>
+          <a class="btn btn--outline-dark btn--lg" data-mail data-subject="Predstavitev GymRhythm za borilni klub" href="mailto:info@gymrhythmapp.com?subject=Predstavitev%20GymRhythm%20za%20borilni%20klub">Rezervirajte predstavitev</a>
+        </div>
+        <p class="cta__mail">ali pišite na <a data-mail data-plain href="mailto:info@gymrhythmapp.com">info@gymrhythmapp.com</a></p>
+      </div></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <a class="logo" href="/" aria-label="GymRhythm — domov">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="var(--volt)"/><path d="M6 16.5h4.5l2.5-6 4.5 12 3-8.5 1.5 2.5H26" fill="none" stroke="#0a0b0d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="logo__word">gymrhythm</span>
+      </a>
+      <p>Platforma na ključ za fitnese, vadbene studie in borilne klube. Narejeno v Sloveniji.</p>
+      <nav aria-label="Noga">
+        <a href="/">Za fitnese</a>
+        <a href="/#denar">Računi in FURS</a>
+        <a href="/#varnost">Varnost</a>
+        <a href="/?klub=borilni#registracija">Registracija</a>
+        <a href="https://app.gymrhythmapp.com/login" data-app-login>Prijava</a>
+        <a href="#kontakt">Kontakt</a>
+        <a href="/zasebnost.html">Zasebnost</a>
+      </nav>
+      <small>© <span id="year">2026</span> GymRhythm. Imena članov, trenerjev in skupin na tej strani so ponazoritve.</small>
+    </div>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
